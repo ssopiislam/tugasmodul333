@@ -47,6 +47,7 @@ public class ticketBookingPlane implements ticketBookingPlanee {
         System.out.println("Destination: " + destination);
         System.out.println("Seat Number: " + seatNumber);
         System.out.println("Total Price: " + (price + (price * 0.1)));
+        System.out.println("memasuki pesawat");
     }
 
     /**
